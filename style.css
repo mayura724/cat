@@ -1,0 +1,232 @@
+body{
+     margin:0;
+    padding:15px;
+    height:100vh;
+    box-sizing:border-box;
+
+
+ background-image:url("assets/starry\ sky.png");
+    background-size:cover;
+    background-position:center;
+    background-repeat:no-repeat;
+
+    overflow:hidden;
+    color:white;
+    text-align:center;
+}
+
+/*body::before{
+    content:"";
+    position:fixed;
+    inset:0;
+
+    background:rgba(0,0,0,0.35);
+
+    z-index:-1;
+}*/
+
+h1{
+    color:#ffb6c1;
+}
+
+.moods{
+    display:flex;
+    justify-content:center;
+    gap:15px;
+    flex-wrap:wrap;
+    margin:15px 0;
+}
+
+.mood{
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    justify-content:center;
+    width:90px;
+    background:transparent;
+    border:none;
+    cursor:pointer;
+}
+
+.mood img{
+    width:60px;
+    height:60px;
+    object-fit:cover;
+    border-radius:50%;
+}
+
+.mood span{
+     display:block !important;
+    margin-top:8px !important;
+    background: transparent !important;
+    color:#ffb6c1;   /* same pink as save button */
+    font-weight:bold;
+    font-size:14px;
+    margin-top: 6px;
+    text-align:center;
+}
+
+/*#selectedMood{
+    color:#ffb6c1;
+    font-weight:bold;
+}*/
+
+.feeling-title{
+    color:white;
+    font-size:18px;
+    margin-bottom:10px;
+    display:block;
+}
+
+/* Diary textbox */
+#note{
+    display:block;
+    width:90%;
+    height:80px;
+    margin:15px auto;
+    padding:10px;
+    border-radius:12px;
+    border:none;
+    background:white;
+    color:black;
+    font-size:14px;
+}
+
+.stars {
+    position: fixed;
+    inset: 0;
+    pointer-events: none;
+    background-image:
+        radial-gradient(2px 2px at 20px 30px, white, transparent),
+        radial-gradient(2px 2px at 150px 100px, white, transparent),
+        radial-gradient(2px 2px at 300px 250px, white, transparent),
+        radial-gradient(2px 2px at 500px 80px, white, transparent),
+        radial-gradient(2px 2px at 700px 200px, white, transparent);
+    animation: twinkle 4s infinite alternate;
+}
+
+@keyframes twinkle {
+    from { opacity: 0.4; }
+    to   { opacity: 1; }
+}
+
+.shooting-star {
+    position: fixed;
+    top: 80px;
+    left: -200px;
+    width: 200px;
+    height: 2px;
+    background: linear-gradient(to right, transparent, white);
+    transform: rotate(-20deg);
+    animation: shooting 8s linear infinite;
+}
+
+@keyframes shooting {
+    0% {
+        left: -200px;
+        top: 80px;
+        opacity: 0;
+    }
+
+    10% {
+        opacity: 1;
+    }
+
+    30% {
+        left: 120%;
+        top: 300px;
+        opacity: 0;
+    }
+
+    100% {
+        left: 120%;
+        top: 300px;
+        opacity: 0;
+    }
+}
+
+textarea{
+    width:90%;
+    height:70px;
+    padding:10px;
+    border-radius:10px;
+     resize:none;
+    font-size:14px;
+    position: relative;
+    z-index: 100;
+}
+
+#saveBtn{
+    margin-top:15px;
+    padding:10px 20px;
+    border:none;
+    border-radius:10px;
+    background:#ffb6c1;
+    cursor:pointer;
+    position: relative;
+    z-index: 100;
+}
+
+.entry{
+    width:180px;
+
+    background:white;
+    color:black !important;
+
+    padding:10px;
+    margin:8px;
+
+    border-radius:12px;
+
+    text-align:left;
+
+    box-shadow:0 2px 8px rgba(0,0,0,0.2);
+}
+
+.entry h3{
+    color:#ff69b4;
+    margin:0 0 5px 0;
+}
+
+.entry p{
+    color:black;
+    margin:5px 0;
+}
+
+.entry small{
+    color:gray;
+}
+
+#entries{
+    height:250px;
+    overflow-y:auto;
+
+    display:flex;
+    flex-wrap:wrap;
+
+    gap:10px;
+
+    justify-content:flex-start;
+    align-content:flex-start;
+
+    margin-top:10px;
+}
+
+.stars,
+.shooting-star{
+    z-index:-1;
+}
+body{
+    position:relative;
+}
+
+h1,
+h2,
+p,
+.moods,
+textarea,
+#saveBtn,
+#entries{
+    position:relative;
+    z-index:10;
+}

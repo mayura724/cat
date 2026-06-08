@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Cat Mood Diary</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>🐱 Cat Mood Diary</h1>
+
+<h2 class="feeling-title">How do you feel today?</h2>
+
+<p>
+    Selected Mood:
+    <span id="selectedMood">None</span>
+</p>
+
+<div class="moods">
+<button class="mood" data-mood="Happy">
+    <img src="assets/peach-goma-happy-side-to-side.gif" alt="Happy Cat">
+<span>Happy</span></button>
+    <button class="mood" data-mood="Excited"> <img src="assets/mochi-peachcat-cute-cat.gif" alt="Excited Cat">
+    <span>Excited</span></button>
+    <button class="mood" data-mood="Sleepy"> <img src="assets/sad-cute.gif" alt="Sleepy Cat"> <span>Sleepy</span></button>
+    <button class="mood" data-mood="Sad"> <img src="assets/peach-cat-goma.gif" alt="Sad Cat"> <span>Sad</span></button>
+    <button class="mood" data-mood="Angry"> <img src="assets/mochi-cat-mad-cat.gif" alt="Angry Cat"> <span>Angry</span></button>
+</div>
+
+<div class="stars"></div>
+<div class="shooting-star"></div>
+
+
+
+<textarea id="note" placeholder="How was your day?"></textarea>
+
+<button id="saveBtn">Save Entry</button>
+
+<h2>Diary Entries</h2>
+
+<div id="entries"></div>
+
+<script src="ca.js"></script>
+</body>
+</html> 
